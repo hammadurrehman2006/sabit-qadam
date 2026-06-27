@@ -1,0 +1,352 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SabitQadam | Subscription Plans</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;family=Inter:wght@400;600;700;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        :root {
+            --emerald-glow: rgba(78, 222, 163, 0.15);
+            --glass-fill: rgba(19, 19, 21, 0.4);
+        }
+        
+        body {
+            background-color: #0e0e10;
+            color: #e5e1e4;
+            overflow-x: hidden;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .font-headline-md { font-family: 'Inter', sans-serif; }
+        .font-display-lg { font-family: 'Inter', sans-serif; }
+        .font-label-mono { font-family: 'Space Mono', monospace; }
+        .font-body-base { font-family: 'Inter', sans-serif; }
+
+        .glass-card {
+            background: var(--glass-fill);
+            backdrop-filter: blur(24px);
+            border: 1px solid #27272A;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-card:hover {
+            border-color: rgba(78, 222, 163, 0.5);
+            box-shadow: 0 0 30px 0 var(--emerald-glow);
+            transform: translateY(-4px);
+        }
+
+        .cyber-grid {
+            background-image: 
+                linear-gradient(to right, rgba(78, 222, 163, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(78, 222, 163, 0.03) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+
+        .scanning-line {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #4edea3, transparent);
+            width: 100%;
+            position: absolute;
+            animation: scan 4s linear infinite;
+        }
+
+        @keyframes scan {
+            0% { top: 0%; opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { top: 100%; opacity: 0; }
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#4edea3",
+                        "on-primary": "#003824",
+                        "surface": "#131315",
+                        "surface-container-low": "#1c1b1d",
+                        "surface-container-lowest": "#0e0e10",
+                        "outline-variant": "#3c4a42",
+                        "on-surface": "#e5e1e4",
+                        "on-surface-variant": "#bbcabf",
+                        "secondary-container": "#45464e",
+                        "on-secondary-container": "#b4b4bd",
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "16px",
+                        "margin-desktop": "40px"
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.03em", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.05em", "fontWeight": "700"}],
+                        "label-mono": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                        "body-base": ["16px", {"lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400"}],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-surface-container-lowest text-on-surface selection:bg-primary/30 selection:text-primary">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-3 w-[92%] bg-surface/40 backdrop-blur-xl rounded-full mt-6 max-w-7xl mx-auto border border-outline-variant/20 shadow-[0_8px_32px_0_rgba(0,0,0,0.8)]">
+<div class="font-headline-md text-headline-md font-bold tracking-tighter text-white">SabitQadam</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-on-surface transition-all duration-300" href="#">Home</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-on-surface transition-all duration-300" href="#">About Us</a>
+<a class="font-label-mono text-label-mono text-primary border-b-2 border-primary pb-1 transition-all duration-300" href="#">Subscription</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-on-surface transition-all duration-300" href="#">Contact Us</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-mono text-label-mono font-bold active:scale-[0.98] transition-all duration-200 hover:shadow-[0_0_15px_rgba(78,222,163,0.3)]">
+            Book a Scan
+        </button>
+</nav>
+<main class="relative pt-40 pb-20 px-6 max-w-7xl mx-auto cyber-grid min-h-screen">
+<!-- Hero Section -->
+<header class="text-center mb-24 relative z-10">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-primary/20 bg-primary/5 text-primary mb-6 animate-pulse">
+<span class="material-symbols-outlined text-[14px]">bolt</span>
+<span class="font-label-mono text-[10px] tracking-[0.2em] uppercase">High-Precision Engineering</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-surface max-w-3xl mx-auto mb-6">
+                Your path to lasting comfort.
+            </h1>
+<p class="font-body-base text-body-base text-on-surface-variant max-w-xl mx-auto">
+                Smart scanning. Firm foundations. Secure your biomechanical future with SabitQadam's tailored support ecosystem.
+            </p>
+</header>
+<!-- Subscription Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative z-10">
+<!-- Solo Stride Card -->
+<div class="glass-card rounded-xl p-8 flex flex-col h-full group">
+<div class="flex justify-between items-start mb-10">
+<div>
+<h3 class="font-headline-md text-headline-md mb-1">Solo Stride</h3>
+<p class="font-label-mono text-[11px] text-primary">INDIVIDUAL PRECISION</p>
+</div>
+<span class="material-symbols-outlined text-primary/40 group-hover:text-primary transition-colors">person</span>
+</div>
+<div class="relative w-full aspect-video rounded-lg overflow-hidden bg-surface-container mb-8 border border-outline-variant/10">
+<div class="scanning-line"></div>
+<img class="w-full h-full object-cover opacity-60" data-alt="A highly detailed, industrial close-up of a carbon-fiber textured custom insole resting on a sleek black reflective surface. The insole has emerald green glowing accents along its contours. The lighting is dramatic and moody, emphasizing the high-tech biomechanical engineering. The background is a deep obsidian dark mode aesthetic with subtle cybernetic grid patterns." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlm9KMuQG1urPFxBnjMO_CVr4aMUP4KLjGfvrUwXcO-x1RpM-p7CncMRelrSK_dHQLV65-OJhnBAphO5IN2CQ-siL4DLKLiUZH4Y-V9AZBsHyI2TJFQf7gpMNc4vwD2OkubL6WBdbODPM6H5LmoN8CIlA4xSLcg-TqnpBe-V9SwcFKWSo9ynYIohFQVmSuMRaG0C2tzTDCZsr1THn-A3nMrZDWCLGrYS2ICqxlmbSCCRvTrx-sPZPESw">
+</div>
+<div class="flex-grow">
+<ul class="space-y-4 mb-10">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span class="font-body-base text-sm">Full Biometric 3D Foot Scan</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span class="font-body-base text-sm">Custom Carbon-Composite Insole Pair</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span class="font-body-base text-sm">Digital Biomechanical Report</span>
+</li>
+</ul>
+</div>
+<div class="mt-auto">
+<div class="mb-6">
+<span class="font-display-lg text-3xl">$249</span>
+<span class="font-label-mono text-on-surface-variant text-[12px]">/ ONE-TIME</span>
+</div>
+<button class="w-full py-4 rounded-lg border border-outline-variant hover:border-primary/50 hover:bg-primary/5 transition-all duration-300 font-label-mono text-label-mono font-bold tracking-widest uppercase active:scale-[0.98]">
+                        Order Now
+                    </button>
+</div>
+</div>
+<!-- Corporate Mobility Card -->
+<div class="glass-card rounded-xl p-8 flex flex-col h-full group border-primary/30 bg-primary/[0.02]">
+<div class="absolute -top-3 right-8 bg-primary text-on-primary px-4 py-1 rounded-full font-label-mono text-[10px] font-bold tracking-tighter">
+                    MOST POPULAR
+                </div>
+<div class="flex justify-between items-start mb-10">
+<div>
+<h3 class="font-headline-md text-headline-md mb-1">Corporate Mobility</h3>
+<p class="font-label-mono text-[11px] text-primary">WELLNESS AT SCALE</p>
+</div>
+<span class="material-symbols-outlined text-primary">groups</span>
+</div>
+<div class="relative w-full aspect-video rounded-lg overflow-hidden bg-surface-container mb-8 border border-outline-variant/10">
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent z-10"></div>
+<img class="w-full h-full object-cover" data-alt="A professional top-down view of a modern clinic table where multiple custom-fit orthopedic insoles are neatly arranged. Beside them is a high-tech tablet displaying a 3D thermal heatmap of a human foot with vibrant red, yellow, and green data points. The scene is lit with cool blue and emerald green studio lights, creating a sophisticated and sterile medical-tech vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkXt9LAcLufISfXnk5CZfjtmku3EJZadou8s3jxhZJDrtknB-IbzQ5M_CnVdIsW8aLUGPNYOwUce0hfbtw13VFE2NEwKWPaxxZa0ZzP9i8DHeL7jG23NibCVRaPcQxNTsRNP935GX7VywCQf0D6_QVnqF9lQbgsraxyhu1cYL00bGtLNQSEIBaYwqysTISrFIJjxqhudr0EPCk0_MvGPShp4Yv4z1wS5jFqebA0IKERKuDmkANqVfPvA">
+<div class="absolute bottom-4 left-4 z-20 font-label-mono text-[10px] text-primary tracking-widest">BATCH PROCESSING ACTIVE</div>
+</div>
+<div class="flex-grow">
+<ul class="space-y-4 mb-10">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span class="font-body-base text-sm">On-site employee scanning event</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span class="font-body-base text-sm">Bulk pricing for 20+ units</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span class="font-body-base text-sm">Posture &amp; ergonomic consultation</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span class="font-body-base text-sm">Dedicated account manager</span>
+</li>
+</ul>
+</div>
+<div class="mt-auto">
+<div class="mb-6">
+<span class="font-display-lg text-3xl">Custom</span>
+<span class="font-label-mono text-on-surface-variant text-[12px]">/ QUOTE BASED</span>
+</div>
+<button class="w-full py-4 rounded-lg bg-primary text-on-primary hover:shadow-[0_0_20px_rgba(78,222,163,0.4)] transition-all duration-300 font-label-mono text-label-mono font-bold tracking-widest uppercase active:scale-[0.98]">
+                        Contact Sales
+                    </button>
+</div>
+</div>
+<!-- Clinic Partner Card -->
+<div class="glass-card rounded-xl p-8 flex flex-col h-full group">
+<div class="flex justify-between items-start mb-10">
+<div>
+<h3 class="font-headline-md text-headline-md mb-1">Clinic Partner</h3>
+<p class="font-label-mono text-[11px] text-primary">B2B INTEGRATION</p>
+</div>
+<span class="material-symbols-outlined text-primary/40 group-hover:text-primary transition-colors">medical_services</span>
+</div>
+<div class="relative w-full aspect-video rounded-lg overflow-hidden bg-surface-container mb-8 border border-outline-variant/10">
+<div class="scanning-line" style="animation-delay: 2s"></div>
+<img class="w-full h-full object-cover opacity-60" data-alt="A futuristic medical visualization of a transparent human foot in a scanning position, revealing internal heat signatures and pressure points in vivid oranges and greens. The image is set against a dark, technical background with floating digital metrics, coordinates, and skeletal overlays. The aesthetic is clean, precise, and cinematic, reminiscent of high-end biomechanical software interfaces." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdJPoCP_iM7hw_c3PtAbKskseM5LzOKeWGjaHPsWWmVsptfGJ50NSpCzdtFsBRdDCV5y-pSdxDtPM182mTe3b325W1VGLgzXD-MWX8ThaOemZ06ikQD2cbN9GotqmIJ0Yyu44UoiWVaY700NWbfsiokvEJqJ6thI_izPVomGE4Lfjcsy1q-3W6qsfuoYD0eeHlJzRVpavkbHBniEIBYYnhVuoVkXz2z3Z7y-0o5s-dpamrCyy4ikYZdw">
+</div>
+<div class="flex-grow">
+<ul class="space-y-4 mb-10">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span class="font-body-base text-sm">Proprietary scanning hardware lease</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span class="font-body-base text-sm">White-labeled mobile diagnostic app</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span class="font-body-base text-sm">48-hour prototype manufacturing</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span class="font-body-base text-sm">Physio-grade API integration</span>
+</li>
+</ul>
+</div>
+<div class="mt-auto">
+<div class="mb-6">
+<span class="font-display-lg text-3xl">$1,499</span>
+<span class="font-label-mono text-on-surface-variant text-[12px]">/ MONTHLY BASE</span>
+</div>
+<button class="w-full py-4 rounded-lg border border-outline-variant hover:border-primary/50 hover:bg-primary/5 transition-all duration-300 font-label-mono text-label-mono font-bold tracking-widest uppercase active:scale-[0.98]">
+                        Partner with Us
+                    </button>
+</div>
+</div>
+</div>
+<!-- Secondary Section: Data Mesh -->
+<section class="mt-32 p-12 glass-card rounded-2xl relative overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<div class="absolute inset-0 cyber-grid"></div>
+</div>
+<div class="relative z-10 flex flex-col md:flex-row items-center gap-12">
+<div class="md:w-1/2">
+<h2 class="font-display-lg text-3xl mb-6">Unrivaled Precision.<br>Zero Compromise.</h2>
+<p class="font-body-base text-on-surface-variant mb-8">
+                        Every SabitQadam foundation starts with a high-fidelity 500-point pressure scan. Our algorithms analyze your kinetic chain to engineer support that doesn't just feel good—it improves your structural alignment.
+                    </p>
+<div class="grid grid-cols-2 gap-6">
+<div>
+<div class="font-label-mono text-primary text-xl mb-1">0.05mm</div>
+<div class="font-label-mono text-[10px] text-on-surface-variant uppercase tracking-widest">Print Tolerance</div>
+</div>
+<div>
+<div class="font-label-mono text-primary text-xl mb-1">100%</div>
+<div class="font-label-mono text-[10px] text-on-surface-variant uppercase tracking-widest">Carbon Recycled</div>
+</div>
+</div>
+</div>
+<div class="md:w-1/2 relative group">
+<div class="absolute -inset-4 bg-primary/10 blur-3xl group-hover:bg-primary/20 transition-all duration-700"></div>
+<div class="relative rounded-xl border border-primary/30 overflow-hidden shadow-2xl">
+<img class="w-full h-auto grayscale group-hover:grayscale-0 transition-all duration-500 object-cover" alt="2D biometric foot scan report showing heatmaps and technical parameters" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_FPupwZgHobd1V05UtlQ9oCo1RuXte1atxmOjw9bXF5-jqtnREskPswpZeFbRJtsGwcAU9AK90ENpeu8WxPZltLb9nlOpxKkb3ae0JQu2fP_RhZ_pb17hfKu2cwxz6mYMFjUHQ6s_2QZx0tvOiNBWi4WeY-0-lFABb6CPdXTqFwMNFwut5lwq17BD8a7dqrQgpaAHM36uIOb2xhZspcWfsC207sSDUeCBOWmXfd4qxyCk5nTtJlSAiA">
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest w-full pt-20 pb-10 border-t border-outline-variant/10 mt-20">
+<div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-start md:items-center gap-10">
+<div>
+<div class="font-headline-md text-headline-md font-black text-on-surface mb-2">SABITQADAM</div>
+<p class="font-label-mono text-[10px] text-on-surface-variant tracking-widest uppercase">© 2024 SABITQADAM. HIGH-STAKES PRECISION ENGINEERING.</p>
+</div>
+<div class="flex flex-wrap gap-8">
+<a class="font-label-mono text-label-mono text-on-secondary-container hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-mono text-label-mono text-on-secondary-container hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="font-label-mono text-label-mono text-on-secondary-container hover:text-primary transition-colors" href="#">Hardware Docs</a>
+<a class="font-label-mono text-label-mono text-on-secondary-container hover:text-primary transition-colors" href="#">Global Support</a>
+</div>
+<div class="flex gap-4">
+<button class="w-10 h-10 rounded-full border border-outline-variant/30 flex items-center justify-center hover:border-primary transition-all">
+<span class="material-symbols-outlined text-[18px]">share</span>
+</button>
+<button class="w-10 h-10 rounded-full border border-outline-variant/30 flex items-center justify-center hover:border-primary transition-all">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+</button>
+</div>
+</div>
+</footer>
+<!-- Bottom Navigation Bar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-surface/80 backdrop-blur-xl border-t border-outline-variant/20 flex justify-around items-center py-4 px-6">
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-mono text-[9px]">HOME</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="font-label-mono text-[9px]">PLANS</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-mono text-[9px]">SUPPORT</span>
+</a>
+</nav>
+<script>
+        // Micro-interactions
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mousemove', e => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+    </script>
+
+
+
+
+</body></html>

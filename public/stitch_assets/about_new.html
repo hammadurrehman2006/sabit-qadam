@@ -1,0 +1,277 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>About Us | SabitQadam</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;family=Plus+Jakarta+Sans:wght@300;400;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#ffb3af",
+                    "on-primary-fixed-variant": "#005236",
+                    "primary-fixed-dim": "#4edea3",
+                    "inverse-surface": "#e5e1e4",
+                    "on-surface-variant": "#bbcabf",
+                    "on-error-container": "#ffdad6",
+                    "on-secondary-fixed": "#1a1b22",
+                    "on-tertiary": "#650911",
+                    "surface-tint": "#4edea3",
+                    "background": "#131315",
+                    "surface": "#131315",
+                    "tertiary": "#ffb3af",
+                    "surface-variant": "#353437",
+                    "on-error": "#690005",
+                    "secondary": "#c6c6cf",
+                    "surface-container-high": "#2a2a2c",
+                    "primary-fixed": "#6ffbbe",
+                    "error": "#ffb4ab",
+                    "surface-container": "#201f22",
+                    "secondary-container": "#45464e",
+                    "on-tertiary-fixed-variant": "#842225",
+                    "on-background": "#e5e1e4",
+                    "inverse-primary": "#006c49",
+                    "on-secondary": "#2f3037",
+                    "outline": "#86948a",
+                    "tertiary-fixed": "#ffdad7",
+                    "primary": "#4edea3",
+                    "on-tertiary-fixed": "#410005",
+                    "inverse-on-surface": "#313032",
+                    "surface-bright": "#39393b",
+                    "secondary-fixed": "#e2e1eb",
+                    "primary-container": "#10b981",
+                    "surface-container-highest": "#353437",
+                    "surface-container-low": "#1c1b1d",
+                    "on-secondary-fixed-variant": "#45464e",
+                    "on-primary": "#003824",
+                    "tertiary-container": "#fc7c78",
+                    "on-secondary-container": "#b4b4bd",
+                    "on-primary-container": "#00422b",
+                    "on-tertiary-container": "#711419",
+                    "outline-variant": "#3c4a42",
+                    "on-surface": "#e5e1e4",
+                    "surface-container-lowest": "#0e0e10",
+                    "secondary-fixed-dim": "#c6c6cf",
+                    "on-primary-fixed": "#002113",
+                    "error-container": "#93000a",
+                    "surface-dim": "#131315"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "16px",
+                    "bento-gap": "12px",
+                    "base-unit": "4px",
+                    "margin-mobile": "20px",
+                    "margin-desktop": "40px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "label-mono": ["Space Mono"],
+                    "body-base": ["Plus Jakarta Sans"],
+                    "display-lg-mobile": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.03em", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.05em", "fontWeight": "700"}],
+                    "label-mono": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                    "body-base": ["16px", {"lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.04em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #0e0e10;
+            color: #e5e1e4;
+            overflow-x: hidden;
+        }
+        .glass-card {
+            background: rgba(20, 20, 22, 0.4);
+            backdrop-filter: blur(24px);
+            border: 1px solid #27272A;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            border-color: rgba(78, 222, 163, 0.5);
+            box-shadow: 0 0 30px rgba(78, 222, 163, 0.15);
+        }
+        .mesh-bg {
+            background-image: radial-gradient(circle at 2px 2px, #27272A 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #4edea3 0%, #ffffff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .scanning-line {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #4edea3, transparent);
+            animation: scan 3s ease-in-out infinite;
+        }
+        @keyframes scan {
+            0%, 100% { transform: translateY(0); opacity: 0; }
+            50% { transform: translateY(200px); opacity: 1; }
+        }
+    </style>
+</head>
+<body class="font-body-base selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-3 w-[92%] bg-surface/40 backdrop-blur-xl rounded-full mt-6 max-w-7xl mx-auto border border-outline-variant/20 shadow-[0_8px_32px_0_rgba(0,0,0,0.8)]">
+<div class="font-headline-md text-headline-md font-bold tracking-tighter text-white">SabitQadam</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-secondary-container hover:text-on-surface transition-all duration-300 font-label-mono text-label-mono" href="#">Home</a>
+<a class="text-primary border-b-2 border-primary pb-1 font-label-mono text-label-mono" href="#">About Us</a>
+<a class="text-on-secondary-container hover:text-on-surface transition-all duration-300 font-label-mono text-label-mono" href="#">Subscription</a>
+<a class="text-on-secondary-container hover:text-on-surface transition-all duration-300 font-label-mono text-label-mono" href="#">Contact Us</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-mono text-label-mono font-bold hover:shadow-[0_0_15px_rgba(78,222,163,0.3)] hover:border-primary/50 active:scale-[0.98] transition-all duration-300">
+            Book a Scan
+        </button>
+</nav>
+<main class="relative pt-40 pb-20 px-4 md:px-margin-desktop max-w-7xl mx-auto z-10">
+<!-- Hero Section -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-bento-gap mb-20">
+<div class="lg:col-span-8 flex flex-col justify-center">
+<span class="font-label-mono text-label-mono text-primary tracking-[0.2em] mb-4">ESTABLISHED IN KARACHI</span>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg gradient-text mb-6">
+                    Revolutionizing comfort with every step.
+                </h1>
+<p class="font-headline-md text-headline-md text-on-surface-variant max-w-2xl mb-8">
+                    Smart scanning. Firm foundations. We believe that walking should be effortless, not painful.
+                </p>
+</div>
+<div class="lg:col-span-4 relative group h-[400px] rounded-xl overflow-hidden glass-card">
+<img alt="SabitQadam Foot Heatmap Visualization" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_FPupwZgHobd1V05UtlQ9oCo1RuXte1atxmOjw9bXF5-jqtnREskPswpZeFbRJtsGwcAU9AK90ENpeu8WxPZltLb9nlOpxKkb3ae0JQu2fP_RhZ_pb17hfKu2cwxz6mYMFjUHQ6s_2QZx0tvOiNBWi4WeY-0-lFABb6CPdXTqFwMNFwut5lwq17BD8a7dqrQgpaAHM36uIOb2xhZspcWfsC207sSDUeCBOWmXfd4qxyCk5nTtJlSAiA">
+<div class="absolute inset-0 scanning-line pointer-events-none"></div>
+<div class="absolute bottom-4 left-4 font-label-mono text-label-mono bg-surface/80 backdrop-blur px-3 py-1 border border-primary/20 rounded">
+                    DATA_VIZ_01 // HEATMAP_ANALYSIS
+                </div>
+</div>
+</section>
+<!-- Bento Grid Story -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-bento-gap">
+<!-- The Problem/Origin -->
+<div class="md:col-span-2 glass-card rounded-xl p-8 flex flex-col justify-between" style="--mouse-x: 355px; --mouse-y: 268px;">
+<div>
+<span class="material-symbols-outlined text-primary mb-4" style="font-size: 32px;">location_on</span>
+<h3 class="font-headline-md text-headline-md mb-4 text-on-surface">The Karachi Initiative</h3>
+<p class="text-on-surface-variant text-lg leading-relaxed">
+                        In the bustling heart of Karachi, millions spend their entire day on their feet. From the long shifts of service workers to the daily commutes on uneven pavements, foot fatigue isn't just a nuisance—it's a barrier to a productive life. SabitQadam was born from a simple mission: to help our community walk without pain and stand comfortably from dawn to dusk.
+                    </p>
+</div>
+<div class="mt-8 flex items-center gap-4">
+<div class="h-[1px] flex-grow bg-outline-variant/30"></div>
+<span class="font-label-mono text-label-mono text-on-surface-variant italic">Rooted in local engineering</span>
+</div>
+</div>
+<!-- The Tech/Product -->
+<div class="md:col-span-1 glass-card rounded-xl overflow-hidden flex flex-col">
+<div class="h-64 overflow-hidden relative">
+<img alt="SabitQadam Custom Insole Graphic" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDNT0N0NhfplDlpvbWGJD1Sd7vuMqXSFI7M4lWeNjZFie4AVX5QztqJu41RkXKbK8sqXavYe17b5l3xiTJTOhICBwpldYl0zoRIS2l1u7zxcjGzkmFnMyw4AmLVjY07CON9nztQLd3QW7A0mYBSGjsV2a02vfQDg7tkIs8zc68eKe2xilQcky1gGVC-JDlsI4i7P8-Qitouh823aQAmorrhS11CuDStYoR3likwWSgb6t5t-HJS-h2eA">
+</div>
+<div class="p-6">
+<h3 class="font-label-mono text-label-mono font-bold text-primary mb-2">PRECISION FIT</h3>
+<p class="text-on-surface-variant text-sm">
+                        Our custom insoles aren't just accessories; they are high-stakes precision hardware for your feet, designed for elite performance and all-day reliability.
+                    </p>
+</div>
+</div>
+<!-- The Experience -->
+<div class="glass-card rounded-xl p-8">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary" data-weight="fill">verified</span>
+<span class="font-label-mono text-label-mono text-primary">PHYSICAL SCANNING</span>
+</div>
+<h4 class="font-headline-md text-headline-md mb-3 text-on-surface">Exclusive Location</h4>
+<p class="text-on-surface-variant text-sm mb-6">
+                    To ensure the highest accuracy, our advanced scanning experience is located exclusively in Karachi. We believe in tactile, hands-on precision.
+                </p>
+<div class="flex items-center gap-2 text-primary font-bold">
+<span class="font-label-mono text-label-mono">VIEW MAP</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+<!-- The Philosophy -->
+<div class="md:col-span-2 glass-card rounded-xl p-8 flex flex-col justify-center border-l-4 border-l-primary">
+<blockquote class="text-2xl md:text-3xl font-light italic text-on-surface leading-tight mb-6">
+                    "Comfort is the foundation of confidence. When your feet are stable, your entire day changes."
+                </blockquote>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container font-bold">SQ</div>
+<div>
+<p class="font-bold text-on-surface">Team SabitQadam</p>
+<p class="text-on-surface-variant text-sm font-label-mono uppercase tracking-widest">The Engineering Collective</p>
+</div>
+</div>
+</div>
+</div>
+<!-- CTA Section -->
+<section class="mt-20 glass-card rounded-xl p-12 text-center relative overflow-hidden" style="--mouse-x: 427px; --mouse-y: 85.8125px;">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/10 blur-[100px] -mr-32 -mt-32"></div>
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg mb-6 text-on-surface">Ready to stand firm?</h2>
+<p class="text-on-surface-variant max-w-xl mx-auto mb-10 text-lg">
+                Book your personalized scan at our Karachi studio today and experience the difference of engineering-grade comfort.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-primary text-on-primary px-10 py-4 rounded-full font-label-mono text-label-mono font-bold hover:shadow-[0_0_20px_rgba(78,222,163,0.4)] transition-all">
+                    BOOK APPOINTMENT
+                </button>
+<button class="border border-outline-variant text-on-surface px-10 py-4 rounded-full font-label-mono text-label-mono hover:border-primary/50 transition-all">
+                    OUR HARDWARE
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-20 pb-10 bg-surface-container-lowest border-t border-outline-variant/10">
+<div class="flex flex-col md:flex-row justify-between items-center px-4 md:px-margin-desktop max-w-7xl mx-auto gap-gutter">
+<div class="flex flex-col gap-2">
+<div class="font-headline-md text-headline-md font-black text-on-surface">SabitQadam</div>
+<p class="font-label-mono text-label-mono text-on-secondary-container">© 2024 SABITQADAM. HIGH-STAKES PRECISION ENGINEERING.</p>
+</div>
+<div class="flex gap-8 mt-8 md:mt-0">
+<a class="font-label-mono text-label-mono text-on-secondary-container hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-mono text-label-mono text-on-secondary-container hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="font-label-mono text-label-mono text-on-secondary-container hover:text-primary transition-colors" href="#">Hardware Docs</a>
+<a class="font-label-mono text-label-mono text-on-secondary-container hover:text-primary transition-colors" href="#">Global Support</a>
+</div>
+</div>
+</footer>
+<!-- Background Elements -->
+<div class="fixed inset-0 mesh-bg opacity-10 pointer-events-none z-0"></div>
+<div class="fixed top-1/4 -right-1/4 w-[600px] h-[600px] bg-primary/5 blur-[150px] rounded-full pointer-events-none"></div>
+<div class="fixed bottom-1/4 -left-1/4 w-[500px] h-[500px] bg-primary/5 blur-[120px] rounded-full pointer-events-none"></div>
+<script>
+        // Micro-interaction for scanning cards
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+    </script>
+
+
+
+
+
+
+<button class="fixed bottom-8 right-8 z-50 w-14 h-14 flex items-center justify-center rounded-full bg-surface/40 backdrop-blur-xl border border-outline-variant/30 shadow-[0_8px_32px_0_rgba(0,0,0,0.8)] hover:shadow-[0_0_20px_rgba(78,222,163,0.4)] hover:border-primary/50 transition-all duration-300 group" aria-label="Open Chat">
+  <span class="material-symbols-outlined text-primary text-2xl group-hover:scale-110 transition-transform duration-300">chat</span>
+</button></body></html>
